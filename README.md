@@ -10,12 +10,12 @@ This repository contains Python scripts demonstrating how to work with dates and
 
 There are two ways to access the **Kajotte Studio** educational materials. Choose the one that best fits your workflow:
 
-* **Individual Scripts (Quick Access):**
+- **Individual Scripts (Quick Access):**
     For a quick look at specific examples, you can find standalone `.py` files and detailed step-by-step guides in our [**Download Center**](https://kajotte-studio.com/index_download_en.html#python). Best for quick reference while reading the blog.
 
-* **Full Project Environment (Recommended):**
-    For a complete experience, we recommend downloading the official [**v1.0.1 Release**](https://github.com/Kajotte-studio/Python-datetime/releases). This package includes the entire **Secure & Educational Framework**, including the source code, security policies, and automated auditing configurations.
-    * *Simply download the `.zip` from the Assets section and you are ready to go with a pre-configured professional environment.*
+- **Full Project Environment (Recommended):**
+    For a complete experience, we recommend downloading the official [**v1.0.2 Release**](https://github.com/Kajotte-studio/Python-datetime/releases). This package includes the entire **Secure & Educational Framework**, including the source code, security policies, and automated auditing configurations.
+- *Simply download the `.zip` from the Assets section and you are ready to go with a pre-configured professional environment.*
 
 ---
 
@@ -36,17 +36,17 @@ There are two ways to access the **Kajotte Studio** educational materials. Choos
 
 Every commit is automatically audited to ensure the highest educational standards:
 
-* **Linter (Flake8):** Verifies code readability and PEP 8 compliance.
-* **Safety Check:** Scans dependencies for known vulnerabilities.
-* **Security Auditor (Bandit):** Analyzes source code for common security issues.
+- **Linter (Flake8):** Verifies code readability and PEP 8 compliance.
+- **Vulnerability Audit (pip-audit):** Scans project dependencies for known vulnerabilities when `requirements.txt` is non-empty.
+- **Security Auditor (Bandit):** Analyzes source code for common security issues.
 
 ### Core Security Architecture
 
 This repository is protected and audited by the industry-standard security suite to ensure a safe learning environment for the community.
 
-* **GitHub CodeQL (Semantic Analysis):** We use the world’s most advanced semantic analysis engine to scan our codebase. CodeQL treats code as data, allowing us to find and fix complex security vulnerabilities and logical errors before they ever reach the main branch.
-* **Dependabot (Supply Chain Security):** To prevent "supply chain attacks," Dependabot constantly monitors all our dependencies. It automatically identifies outdated or vulnerable libraries and generates pull requests to keep our environment hardened and up-to-date.
-* **Advanced Security Reporting:** We have enabled Private Vulnerability Reporting, allowing security researchers to communicate with us discreetly. This ensures that any potential issues are handled professionally and securely, protecting all users of the Kajotte Studio ecosystem.
+- **GitHub CodeQL (Semantic Analysis):** We use the world’s most advanced semantic analysis engine to scan our codebase. CodeQL treats code as data, allowing us to find and fix complex security vulnerabilities and logical errors before they ever reach the main branch.
+- **Dependabot (Supply Chain Security):** To prevent "supply chain attacks," Dependabot constantly monitors all our dependencies. It automatically identifies outdated or vulnerable libraries and generates pull requests to keep our environment hardened and up-to-date.
+- **Advanced Security Reporting:** We have enabled Private Vulnerability Reporting, allowing security researchers to communicate with us discreetly. This ensures that any potential issues are handled professionally and securely, protecting all users of the Kajotte Studio ecosystem.
 
 
 
@@ -56,10 +56,10 @@ This repository is protected and audited by the industry-standard security suite
 
 This collection includes professional-grade scripts covering:
 
-* **Current State:** Fetching the current system time and date with high precision.
-* **Formatting:** Turning raw data into human-readable text for various regions.
-* **Arithmetic:** Calculating complex time differences, intervals, and countdowns.
-* **Timezones:** Managing and converting time across different global regions securely.
+- **Current State:** Fetching the current system time and date with high precision.
+- **Formatting:** Turning raw data into human-readable text for various regions.
+- **Arithmetic:** Calculating complex time differences, intervals, and countdowns.
+- **Timezones:** Managing and converting time across different global regions securely.
 
 ---
 
@@ -67,11 +67,11 @@ This collection includes professional-grade scripts covering:
 
 Follow these steps to get the environment running on your machine:
 
-1. **Get the files:** * **The Framework (Recommended):** Download the latest [**v1.0.1 Release**](https://github.com/Kajotte-studio/Python-datetime/releases) as a `.zip` and extract it to your folder.
-   * **Single Script:** You can also download standalone `.py` files directly from our [**Download Center**](https://kajotte-studio.com/index_download_en.html#python) on the website.
+1. **Get the files:** * **The Framework (Recommended):** Download the latest [**v1.0.2 Release**](https://github.com/Kajotte-studio/Python-datetime/releases) as a `.zip` and extract it to your folder.
+  - **Single Script:** You can also download standalone `.py` files directly from our [**Download Center**](https://kajotte-studio.com/index_download_en.html#python) on the website.
 2. **Setup:** Open your terminal or command prompt and navigate to the folder containing the files.
 3. **Run a script:** Type `python` followed by the file name to see the results. 
-   * *Example:* `python current_time.py`
+  - *Example:* `python current_time.py`
 4. **Support:** If you encounter any issues or need detailed explanations, please refer to the full guide on our [**Blog - All Programming Posts in One Place**](https://kajotte-studio.com/index_blog_post_proglist_en.html).
 
 ---
@@ -101,8 +101,8 @@ If you find this project useful, you can support its further development:
 
 Since 2020, **Kajotte Studio** has been bridging the gap between programming, photography, music production, and filmmaking. We believe in sharing knowledge through high-quality code and professional visual storytelling. More information about us on [**this page**](https://kajotte-studio.com/index_info_en.html).
 
-* **Main domain:** [kajotte-studio.com](https://kajotte-studio.com)
-* **Inquiries:** [help@kajotte-studio.com](mailto:help@kajotte-studio.com)
+- **Main domain:** [kajotte-studio.com](https://kajotte-studio.com)
+- **Inquiries:** [help@kajotte-studio.com](mailto:help@kajotte-studio.com)
 
 ---
 
