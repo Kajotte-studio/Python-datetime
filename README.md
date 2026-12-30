@@ -88,6 +88,12 @@ We believe in the power of shared tools to drive the modern web forward. All res
 *Note: We kindly ask that the original authorship notice (Kajotte Studio) remains in the source headers.*
 
 ---
+
+### Documentation
+* [kajotte-studio.com/docs](https://kajotte-studio.com/docs)
+* [Full List](https://kajotte-studio.com/docs_list_en.html)
+
+---
 ### 🤝 Support the Project
 
 If you find this project useful, you can support its further development:
